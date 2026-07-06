@@ -52,4 +52,4 @@ Diego Santos se destaca consistentemente como o melhor vendedor, sendo um benchm
 
 
 🛠️ Ferramentas Utilizadas
-Ferramenta Uso Power BI Desktop Construção do dashboard e visualizações Power Query ETL e tratamento dos dados DAX Criação de medidas e KPIs calculadosExcelBase de dados fonte
+Ferramenta Uso Power BI Desktop Construção do dashboard e visualizações Power Query ETL e tratamento dos dados DAX Criação de medidas e KPIs calculados Excel Base de dados fonte
