@@ -30,7 +30,7 @@ Centralizar os principais indicadores de vendas em um painel interativo no Power
    Comparar a contribuição das categorias para orientar prioridades comerciais e a avaliação do mix de produtos.
 3. **Como a receita evolui mês a mês e quais períodos apresentam picos ou quedas?**  
    Identificar variações ao longo do tempo e períodos que merecem investigação para apoiar o planejamento comercial.
-4. **Quais vendedores apresentam os melhores resultados e como o desempenho se distribui na equipe?**  
+4. **Qual vendedor apresenta o melhor resultado?**  
    Comparar os resultados individuais e identificar referências para uma análise mais aprofundada das práticas comerciais.
 5. **Quais produtos se destacam em volume de vendas e receita?**  
    Identificar os produtos de maior destaque para apoiar a avaliação do portfólio e o planejamento de ações comerciais.
