@@ -1,79 +1,38 @@
-# Dashboard de Vendas
+# Dashboard de Vendas · Eletrônicos
 
-📊 Dashboard de Vendas — Eletrônicos
-<p align="left">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge" />
-</p>
+Painel em Power BI para acompanhar receita, lucro e margem de um varejo de eletrônicos. Os filtros de ano e categoria permitem explorar resultados por período e avaliar a contribuição das categorias, dos produtos e da equipe de vendas.
 
-Análise completa do desempenho comercial de uma empresa de eletrônicos, com foco em lucratividade, categorias de produtos, performance de vendedores e evolução de receita ao longo do tempo.
+[Explorar dashboard interativo](https://app.powerbi.com/view?r=eyJrIjoiYmJlNTZmZmMtZjE5OS00MTFmLTk0YzYtMzg2MDc2MmYwYjg3IiwidCI6IjdiNzZjYWM5LTBkYTQtNGNmZC1hZWY1LWEyNDgyNDI5NmYyMiJ9) · [Ver relatório em PDF](TechStorePDF.pdf) · [Baixar base Excel](base_vendas_techstore.xlsx)
 
-🔗 [Ver Dashboard ao Vivo](https://app.powerbi.com/view?r=eyJrIjoiYmJlNTZmZmMtZjE5OS00MTFmLTk0YzYtMzg2MDc2MmYwYjg3IiwidCI6IjdiNzZjYWM5LTBkYTQtNGNmZC1hZWY1LWEyNDgyNDI5NmYyMiJ9
-)
-## 🏢 Contexto do Negócio
+![Dashboard de vendas com indicadores comerciais, lucro por categoria e receita mensal](dashboard.png)
 
-O projeto analisa as vendas de uma empresa do setor de eletrônicos, com um portfólio que inclui notebooks, monitores, smartphones e acessórios. Nesse cenário, a gestão comercial precisa acompanhar tanto o faturamento quanto a lucratividade, entender a contribuição de cada categoria e produto e avaliar os resultados da equipe de vendas ao longo do tempo.
+## Perguntas de negócio
 
-A necessidade de negócio que orienta a análise é transformar os registros de vendas em informações que apoiem a definição de prioridades comerciais. Ao reunir esses indicadores, o dashboard permite identificar oportunidades no mix de produtos, acompanhar variações de receita e direcionar a investigação de resultados por vendedor, período e categoria.
+- Quais categorias mais contribuem para o lucro?
+- Em quais meses a receita foi maior ou menor no recorte selecionado?
+- Quais vendedores e produtos se destacam no painel?
 
-## 🎯 Objetivo da Análise
+## Resultados com todos os anos e categorias
 
-Centralizar os principais indicadores de vendas em um painel interativo no Power BI, permitindo que gestores acompanhem receita, lucro, margem e ticket médio, comparem os resultados por período e categoria e identifiquem oportunidades para melhorar o desempenho comercial.
+A captura mostra os filtros em **Todos** e inclui registros de 2024, 2025 e 2026. Os valores da tabela seguem o arredondamento do painel.
 
-## ❓ Perguntas de Negócio
+| Indicador | Resultado exibido |
+| --- | ---: |
+| Receita total | R$ 114,59 milhões |
+| Lucro total | R$ 21,98 milhões |
+| Margem de lucro | 19,18% |
+| Ticket médio | R$ 3,54 mil |
+| Total de pedidos | 32 mil |
 
-1. **Qual é o resultado geral das vendas no período selecionado?**  
-   Acompanhar receita total, lucro total, margem de lucro e ticket médio para avaliar o desempenho comercial.
-2. **Quais categorias mais contribuem para o lucro total?**  
-   Comparar a contribuição das categorias para orientar prioridades comerciais e a avaliação do mix de produtos.
-3. **Como a receita evolui mês a mês e quais períodos apresentam picos ou quedas?**  
-   Identificar variações ao longo do tempo e períodos que merecem investigação para apoiar o planejamento comercial.
-4. **Qual vendedor apresenta o melhor resultado?**  
-   Comparar os resultados individuais e identificar referências para uma análise mais aprofundada das práticas comerciais.
-5. **Quais produtos se destacam em volume de vendas e receita?**  
-   Identificar os produtos de maior destaque para apoiar a avaliação do portfólio e o planejamento de ações comerciais.
-6. **Como os resultados mudam ao filtrar o ano e a categoria de produto?**  
-   Explorar os segmentos disponíveis no painel para identificar onde estão concentrados os resultados.
+- **Notebooks lideram em lucro total** entre as categorias apresentadas, seguidos por Tablets.
+- **Novembro e dezembro são os meses de maior receita** no gráfico agregado. A relação com Black Friday é uma hipótese. Para avaliá-la, é preciso comparar os mesmos meses por ano e cruzar o resultado com as datas de campanha.
+- **Diego Santos** aparece como o vendedor em destaque, e **Monitor LG 27" 4K** como o produto mais vendido no recorte exibido.
 
-As perguntas delimitam o que o painel busca responder. Explicações para as variações observadas, como o efeito de campanhas ou sazonalidade, dependem de investigação complementar.
+## Dados, metodologia e indicadores
 
-📌 Principais KPIs
-IndicadorValor 💰Receita Total R$ 114,59 milhões 📈Lucro Total R$ 21,98 milhões 🎯Margem de Lucro 19,18% 🛒Ticket Médio R$ 3.540,00 🏆Categoria Líder Notebooks 🥇Melhor Vendedor Diego Santos 📦Produto Mais Vendido Monitor LG 27" 4K
+- **Excel:** arquivo `base_vendas_techstore.xlsx`, disponível no repositório.
+- **Power Query:** importação, limpeza de inconsistências e padronização de nomes e categorias.
+- **Modelo e DAX:** tabela calendário para os recortes de tempo e medidas para os KPIs. A margem de lucro relaciona o lucro total à receita total no mesmo recorte.
+- **Power BI:** comparação do lucro por categoria e da receita por mês, com filtros de ano e categoria. Para investigar variações dentro de um ano, selecione-o no filtro antes de interpretar o gráfico mensal.
 
-📋 Visões e Análises do Painel
-![Descrição](dashboard.png)
-
-🏷️ Lucratividade por Categoria
-Comparativo visual entre as categorias de produtos (Notebooks, Monitores, Smartphones, Acessórios, etc.), ordenadas por contribuição ao lucro total. Permite identificar rapidamente onde concentrar esforços comerciais.
-
-📅 Evolução da Receita Mensal
-Gráfico de linha com a evolução da receita mês a mês, facilitando a identificação de sazonalidades, picos de vendas e quedas de desempenho ao longo do ano.
-
-👤 Ranking de Vendedores
-Visão comparativa entre os vendedores da equipe, com destaque para o top performer e a distribuição de resultado entre os membros do time.
-
-📦 Produtos em Destaque
-Lista dos produtos mais vendidos em volume e receita, auxiliando decisões de estoque, mix de produtos e campanhas promocionais.
-
-🔎 Filtros Interativos
-O painel conta com filtros dinâmicos por ano e categoria, permitindo análises segmentadas e comparações entre períodos.
-
-🧠 Metodologia
-Coleta e Tratamento dos Dados
-
-Dados importados e tratados via Power Query
-Limpeza de inconsistências, padronização de nomes e categorias
-Criação de tabela calendário para análises temporais
-
-💡 Principais Insights
-
-Notebooks lideram em lucro absoluto, mas categorias como Monitores apresentam margens percentuais competitivas
-O ticket médio de R$ 3,54 mil reflete um portfólio de produtos de médio-alto valor agregado
-A receita apresenta variações mensais que indicam sazonalidade, especialmente em períodos como Black Friday e início de ano letivo
-Diego Santos se destaca consistentemente como o melhor vendedor, sendo um benchmark interno para a equipe
-
-
-🛠️ Ferramentas Utilizadas
-Ferramenta Uso Power BI Desktop Construção do dashboard e visualizações Power Query ETL e tratamento dos dados DAX Criação de medidas e KPIs calculados Excel Base de dados fonte
+Os resultados foram conferidos na captura publicada. O painel exibe o ticket médio arredondado, e a fórmula dessa medida não está documentada nos materiais publicados.
